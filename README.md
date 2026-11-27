@@ -1,9 +1,4 @@
-👨‍💻 **Ehsan Nottaghi** — Front End Dev & Game Developer  
-🚀 7+ years in React/Next.js | 🎮 4+ years in Unity  
+👨‍💻 **Ehsan Nottaghi** — Front End / Full Stack Developer (React · TypeScript · Next.js · Node.js)  
+🚀 6+ years building data-driven web apps with React/Next.js | 🛠️ Founder of Shiftness (HR & booking platforms)  
 🎨 Web3 Projects [@KrewStudios](https://krewstudios.com/) | 🔥 32,000+ ETH Trading Volume  
 📫 **How to reach me**: [LinkedIn](https://www.linkedin.com/in/ehsan-notaghi-810145128/) | ✉️ [ehsannotaghi@gmail.com](mailto:ehsannotaghi@gmail.com)
-
-<!---
-ehsannotaghi/ehsannotaghi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
